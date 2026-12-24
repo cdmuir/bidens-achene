@@ -1,7 +1,7 @@
 # Evolutionary Reversibility and the Island Syndrome: Breaking the One-Way Street of Dispersal Loss
 
 [![Publication](https://img.shields.io/badge/Published%20in-EvoLinnean-009E73)](https://doi.org/10.1093/evolinnean/kzag033)
-[![Code and Data](https://img.shields.io/badge/Code%20on-Zenodo-0072B2)](https://doi.org/10.5281/zenodo.25606003)
+[![Code and Data](https://img.shields.io/badge/Code%20and%20Datea%20on-Zenodo-0072B2)](https://doi.org/10.5281/zenodo.25606003)
 
 Code and data for the phylogenetic analyses of achene (fruit) traits in Hawaiian *Bidens*, supporting the manuscript above.
 
